@@ -24,6 +24,7 @@ public class Piano extends IntrumentoAbstrato{
     
     @Override
     public void afinar(){
+        super.afinar();
         System.out.println("Afinando o piano");
     }
     

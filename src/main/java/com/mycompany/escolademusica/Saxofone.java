@@ -20,6 +20,7 @@ public class Saxofone extends IntrumentoAbstrato{
     
     @Override
     public void afinar(){
+        super.afinar();
         System.out.println("Afinando o saxofone");
     }
     

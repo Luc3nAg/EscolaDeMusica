@@ -24,6 +24,7 @@ public class Bateria extends IntrumentoAbstrato{
     
     @Override
     public void afinar(){
+        super.afinar();
         System.out.println("Afinando tons");
     }
     

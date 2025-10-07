@@ -24,6 +24,7 @@ public class Violao extends IntrumentoAbstrato{
     
     @Override
     public void afinar(){
+        super.afinar();
         System.out.println("afinando as cordas do violão");
     }
     
